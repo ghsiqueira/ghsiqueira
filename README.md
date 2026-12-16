@@ -1,53 +1,24 @@
-### Olá, eu sou o Gabriel! 👋
+<img src="img/capa.svg" width="100%" alt="Capa de gibi: Gabriel Siqueira, analista de dados que constrói os próprios apps. Ao lado, uma estante em que as lombadas formam um gráfico de barras: SQL, Looker, n8n, Python, BigQuery, React, TypeScript, Flutter, PostgreSQL e Go.">
 
-Sou um **Analista de Dados** apaixonado por automação e eficiência, atualmente expandindo meus horizontes para o **Desenvolvimento Full Stack**. 
+De dia, trabalho com dados e automação no ecossistema do **Mercado Livre**, pela AtivGreen. Fora dali, faço os programas que eu queria que existissem. Sou formado em Análise e Desenvolvimento de Sistemas pelo Mackenzie.
 
-Atuo no ecossistema do **Mercado Livre**, focando em inteligência de dados, automação de processos e estratégias de growth. Paralelamente, desenvolvo aplicações web modernas explorando o poder da Inteligência Artificial.
+## Nesta edição
 
-- 💼 **Atualmente:** Analista Júnior no Mercado Livre (via AtivGreen), trabalhando com automação, SQL e BigQuery.
-- 🎓 **Formação:** Graduado em Análise e Desenvolvimento de Sistemas na Mackenzie (Dez/2025).
-- 🚀 **Foco Atual:** Unindo o mundo de Dados com Engenharia de Software (React, Node, Python).
-- 🛠️ **Projetos Recentes:**
-    - 🎬 **CineVerse:** Plataforma de filmes com IA, React e TMDB API.
-    - 📊 **DevTracker:** Gerenciador de tarefas inteligente com Django.
-    - 💰 **FinanceApp:** (Em construção) Gestão financeira pessoal.
+<p>
+  <a href="https://github.com/ghsiqueira/sentinel-id"><img src="img/sentinel-id.svg" width="49%" alt="Sentinel ID: login sem senha, aprovado no celular"></a>
+  <img src="img/comicvault.svg" width="49%" alt="ComicVault: catálogo da minha coleção de HQs">
+</p>
 
----
+**[Sentinel ID](https://github.com/ghsiqueira/sentinel-id)** é o login dos meus projetos. O celular mostra quem está tentando entrar, e a aprovação é assinada com a biometria. Também aceita passkeys e funciona como provedor OpenID Connect.<br>
+<sub>Go · React · TypeScript · PostgreSQL · Redis · Flutter</sub>
 
-### 🛠️ Minha Caixa de Ferramentas
+**ComicVault** cuida da minha estante: lê o código de barras, avisa dos lançamentos, acompanha preços e calcula se uma assinatura vale a pena. A entrada é pelo Sentinel ID. O código é fechado por enquanto.<br>
+<sub>Python · FastAPI · React · TypeScript · PostgreSQL</sub>
 
-**Dados & Analytics**
-<div style="display: inline_block"><br>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/N8N-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-</div>
+## No trabalho
 
-**Desenvolvimento Web & Software**
-<div style="display: inline_block"><br>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-</div>
+Consultas em SQL e BigQuery, painéis no Looker e automações com Python e n8n, para que ninguém precise repetir tarefa à mão.
 
----
+## Cartas dos leitores
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <a href="https://github.com/ghsiqueira">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ghsiqueira&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghsiqueira&layout=compact&theme=tokyonight"/>
-  </a>
-</div>
-
----
-
-### 🔗 Vamos conectar?
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-siqueira-524614164/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielh2805@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/gabriel-siqueira-524614164/) · [gabrielh2805@gmail.com](mailto:gabrielh2805@gmail.com)
